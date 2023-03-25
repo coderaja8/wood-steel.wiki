@@ -1,4 +1,4 @@
-1. Category
+1. category
 
 - name
 - image
