@@ -4,13 +4,13 @@
 - image
 - subCategory[]
 
-2. Sub Category
+2. subCategory
 
 - name
 - image
-- Products
+- product[]
 
-3. Products
+3. product
 
 - name
 - image
